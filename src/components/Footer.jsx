@@ -125,17 +125,17 @@ const Footer = () => {
                   <FaMapMarkerAlt className="h-4 w-4 text-red-700" />
                 </span>
                 <address className="not-italic">
-                  Shop No.B-1/6, Aakash Prithvi, Vadod Gam Road, Bhestan, Surat
+                  Plot No. 1, Sai Mohan Society, Aakash Prithvi, Vadod Gam Road, Bhestan, Surat
                   - 395023
                 </address>
               </li>
 
-              <li className="flex items-center gap-3">
+              {/* <li className="flex items-center gap-3">
                 <FaPhone className="h-4 w-4 text-green-600" />
                 <a href="tel:+918401012989" className="hover:text-indigo-600">
                   +918401012989
                 </a>
-              </li>
+              </li> */}
 
               <li className="flex items-center gap-3">
                 <FaWhatsapp className="h-4 w-4 text-green-500" />

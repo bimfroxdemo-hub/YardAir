@@ -5,7 +5,7 @@ import Hero from "../components/Hero";
 import Meta from "../Seo/Meta";
 
 const ADDRESS_DISPLAY =
-  "Shop No.B-1/6, Aakash Prithvi, Vadod Gam Road, Bhestan, Surat - 395023";
+  "Plot No. 1, Sai Mohan Society, Aakash Prithvi, Vadod Gam Road, Bhestan, Surat - 395023";
 const ADDRESS_MAP = "Aakash Prithvi, Vadod Gam Road, Bhestan, Surat - 395023";
 
 const MAP_QUERY = encodeURIComponent(ADDRESS_MAP);
@@ -14,13 +14,13 @@ const MAP_EMBED = `https://www.google.com/maps?q=${MAP_QUERY}&output=embed`;
 
 const Contact = () => {
   const contactInfo = [
-    {
-      Icon: FiPhone,
-      title: "Phone",
-      details: ["+91 8401012989"],
-      action: "Call us anytime",
-      hrefs: ["tel:+91 8401012989"],
-    },
+    // {
+    //   Icon: FiPhone,
+    //   title: "Phone",
+    //   details: ["+91 8401012989"],
+    //   action: "Call us anytime",
+    //   hrefs: ["tel:+91 8401012989"],
+    // },
     {
       Icon: FaWhatsapp,
       title: "WhatsApp",
@@ -32,8 +32,8 @@ const Contact = () => {
       Icon: FiMapPin,
       title: "Address",
       details: [
-        "Shop No.B-1/6, Aakash Prithvi",
-        "Vadod Gam Road, Bhestan, Surat - 395023",
+        "Plot No. 1, Sai Mohan Society, Aakash Prithvi, Vadod Gam Road",
+        "Bhestan, Surat - 395023",
       ],
       action: "Visit our office",
       hrefs: [],
